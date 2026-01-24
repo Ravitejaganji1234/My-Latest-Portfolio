@@ -11,6 +11,6 @@ document.querySelectorAll('.nav-links button').forEach(button => {
 
 // CV Download button handler - open in new tab
 document.getElementById('downloadCvBtn').addEventListener('click', () => {
-  const url = 'Raviteja_Resume_Cloud.pdf';
+  const url = 'Raviteja_Cloud_DevOps_2YOE_Resume.pdf';
   window.open(url, '_blank');
 });
